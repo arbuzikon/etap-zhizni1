@@ -110,7 +110,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <!-- Логотип -->
-                <a href="#home" data-nav="home" class="flex items-center gap-3.5 group">
+                <a href="#home" class="flex items-center gap-3.5 group">
                     <div class="w-10 h-10 rounded-lg bg-pureblack text-purewhite flex items-center justify-center border border-purewhite group-hover:bg-purewhite group-hover:text-pureblack transition-colors p-1.5">
                         <svg viewBox="0 0 64 64" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <!-- Песочные часы / крест завершения -->
@@ -131,30 +131,30 @@
 
                 <!-- Навигация (Desktop) -->
                 <nav class="hidden xl:flex items-center space-x-1 text-xs uppercase tracking-widest font-medium">
-                    <a href="#home" data-route="home" data-nav="home" class="nav-link px-3.5 py-2 rounded-lg bg-purewhite text-pureblack font-bold transition-all">Главная</a>
-                    <a href="#tariffs" data-route="tariffs" data-nav="tariffs" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">Тарифы</a>
-                    <a href="#builder" data-route="builder" data-nav="builder" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">Конструктор</a>
-                    <a href="#catalog" data-route="catalog" data-nav="catalog" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all flex items-center gap-1.5">
+                    <a href="#home" data-route="home" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">Главная</a>
+                    <a href="#tariffs" data-route="tariffs" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">Тарифы</a>
+                    <a href="#builder" data-route="builder" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">Конструктор</a>
+                    <a href="#catalog" data-route="catalog" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all flex items-center gap-1.5">
                         <span>Каталог атрибутики</span>
-                        <span id="nav-cart-badge" class="hidden px-1.5 py-0.5 bg-purewhite text-pureblack rounded text-[10px] font-bold">0</span>
+                        <span id="nav-cart-badge" class="hidden px-1.5 py-0.2 bg-purewhite text-pureblack rounded text-[10px] font-bold">0</span>
                     </a>
-                    <a href="#faq" data-route="faq" data-nav="faq" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">FAQ и Документы</a>
-                    <a href="#booking" data-route="booking" data-nav="booking" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">Бронь и Сертификат</a>
+                    <a href="#faq" data-route="faq" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">FAQ и Документы</a>
+                    <a href="#booking" data-route="booking" class="nav-link px-3.5 py-2 rounded-lg text-ash hover:text-purewhite transition-all">Бронь и Сертификат</a>
                 </nav>
 
                 <!-- Кнопки справа + Бургер-меню -->
                 <div class="flex items-center gap-3">
-                    <a href="#catalog" data-nav="catalog" class="relative p-2.5 rounded-lg bg-void border border-graphite text-purewhite hover:bg-purewhite hover:text-pureblack transition-all" title="Корзина атрибутики и услуг">
+                    <a href="#catalog" class="relative p-2.5 rounded-lg bg-void border border-graphite text-purewhite hover:bg-purewhite hover:text-pureblack transition-all" title="Корзина атрибутики">
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
                         <span id="header-cart-count" class="absolute -top-1.5 -right-1.5 w-4 h-4 rounded-full bg-purewhite text-pureblack text-[10px] font-extrabold flex items-center justify-center border border-pureblack">0</span>
                     </a>
 
-                    <a href="#booking" data-nav="booking" class="hidden sm:inline-flex px-4 py-2.5 rounded-lg bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-wider transition-all">
+                    <a href="#booking" class="hidden sm:inline-flex px-4 py-2.5 rounded-lg bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-wider transition-all">
                         Оформить бронь
                     </a>
 
                     <!-- Мобильный бургер -->
-                    <button id="mobile-menu-btn" type="button" class="xl:hidden p-2.5 rounded-lg bg-void border border-graphite text-purewhite hover:bg-purewhite hover:text-pureblack transition-colors" aria-label="Меню">
+                    <button id="mobile-menu-btn" class="xl:hidden p-2.5 rounded-lg bg-void border border-graphite text-purewhite hover:bg-purewhite hover:text-pureblack transition-colors" aria-label="Меню">
                         <svg id="burger-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
                         <svg id="burger-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
                     </button>
@@ -164,12 +164,12 @@
 
         <!-- Выпадающее мобильное меню -->
         <div id="mobile-menu" class="hidden xl:hidden bg-void border-t border-graphite px-4 py-5 space-y-2">
-            <a href="#home" data-route="home" data-nav="home" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold bg-purewhite text-pureblack border border-transparent">01. Главная</a>
-            <a href="#tariffs" data-route="tariffs" data-nav="tariffs" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">02. Тарифы</a>
-            <a href="#builder" data-route="builder" data-nav="builder" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">03. Конструктор</a>
-            <a href="#catalog" data-route="catalog" data-nav="catalog" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">04. Каталог атрибутики</a>
-            <a href="#faq" data-route="faq" data-nav="faq" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">05. FAQ и Документы</a>
-            <a href="#booking" data-route="booking" data-nav="booking" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">06. Бронь и Сертификат</a>
+            <a href="#home" data-route="home" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">01. Главная</a>
+            <a href="#tariffs" data-route="tariffs" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">02. Тарифы</a>
+            <a href="#builder" data-route="builder" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">03. Конструктор</a>
+            <a href="#catalog" data-route="catalog" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">04. Каталог атрибутики</a>
+            <a href="#faq" data-route="faq" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">05. FAQ и Документы</a>
+            <a href="#booking" data-route="booking" class="mobile-nav-link block px-4 py-3 rounded-xl text-xs uppercase tracking-widest font-semibold text-ash hover:text-purewhite border border-transparent">06. Бронь и Сертификат</a>
         </div>
     </header>
 
@@ -177,11 +177,11 @@
     <main class="relative z-10 flex-grow">
 
         <!-- ===================================================================== -->
-        <!-- СТРАНИЦА 1: ГЛАВНАЯ (#home) — открыта по умолчанию, без пустоты -->
+        <!-- СТРАНИЦА 1: ГЛАВНАЯ (#home) -->
         <!-- ===================================================================== -->
-        <section id="page-home" class="page-view page-transition">
+        <section id="page-home" class="page-view hidden page-transition">
             <!-- Hero-экран -->
-            <div class="pt-14 pb-16 lg:pt-20 lg:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-graphite">
+            <div class="pt-16 pb-20 lg:pt-24 lg:pb-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-graphite">
                 <div class="text-center max-w-4xl mx-auto">
                     <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-void border border-graphite text-silver text-xs font-medium mb-8">
                         <span class="px-2 py-0.5 rounded-full bg-purewhite text-pureblack font-bold text-[10px] uppercase tracking-wider">FINAL RELEASE</span>
@@ -211,17 +211,10 @@
                             <span>Оформить бронь</span>
                         </a>
                     </div>
-
-                    <!-- Плашка-ссылка на аренду близких -->
-                    <div class="mt-8">
-                        <a href="#catalog" onclick="setTimeout(() => filterCatalog('relatives'), 50)" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-charcoal/80 border border-graphite hover:border-purewhite text-xs text-silver hover:text-purewhite transition-all">
-                            <span>Нет близких? Выберите их в каталоге услуг →</span>
-                        </a>
-                    </div>
                 </div>
 
                 <!-- Ключевые показатели бюро -->
-                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6">
                     <div class="p-8 rounded-2xl bg-void border border-graphite text-center">
                         <div class="font-serif text-4xl sm:text-5xl font-extrabold text-purewhite mb-2">100%</div>
                         <div class="text-xs uppercase tracking-[0.2em] text-purewhite font-bold mb-1">Гарантия тишины</div>
@@ -238,22 +231,10 @@
                         <p class="text-xs text-ash">Дежурная бригада выезжает сразу после закрытия квартального отчёта</p>
                     </div>
                 </div>
-
-                <!-- Плашка перехода в Аренду близких -->
-                <div class="mt-8 p-6 sm:p-8 rounded-2xl bg-charcoal border border-purewhite flex flex-col sm:flex-row items-center justify-between gap-4">
-                    <div>
-                        <span class="px-2 py-0.5 rounded bg-purewhite text-pureblack text-[10px] font-extrabold uppercase tracking-widest mr-2">УСЛУГА БЮРО</span>
-                        <span class="font-serif text-lg sm:text-xl font-bold text-purewhite">Нет близких? Арендуйте их в каталоге услуг</span>
-                        <p class="text-xs text-ash mt-1">Профессиональные незнакомцы в чёрных пальто, дальние родственники из-за границы и суровая поддержка по договору NDA.</p>
-                    </div>
-                    <a href="#catalog" onclick="filterCatalog('relatives')" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-widest transition-all whitespace-nowrap text-center">
-                        Выбрать в каталоге →
-                    </a>
-                </div>
             </div>
 
             <!-- Блок «Философия бренда» -->
-            <div class="py-16 lg:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-graphite">
+            <div class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-b border-graphite">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
                     <div class="lg:col-span-5">
                         <span class="text-ash text-xs font-bold uppercase tracking-[0.25em]">Манифест</span>
@@ -263,7 +244,7 @@
                         <p class="text-sm text-ash leading-relaxed mb-6">
                             Мы отказались от устаревших клише в пользу строгого архитектурного минимализма. В мире, перегруженном уведомлениями и горящими строками в таблицах, бюро «Этап жизни» предлагает единственный по-настоящему стабильный статус — <span class="text-purewhite font-semibold">«Вне сети навсегда»</span>.
                         </p>
-                        <a href="#tariffs" data-nav="tariffs" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-void border border-purewhite text-purewhite hover:bg-purewhite hover:text-pureblack text-xs font-bold uppercase tracking-widest transition-all">
+                        <a href="#tariffs" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-void border border-purewhite text-purewhite hover:bg-purewhite hover:text-pureblack text-xs font-bold uppercase tracking-widest transition-all">
                             Изучить тарифную сетку →
                         </a>
                     </div>
@@ -294,13 +275,13 @@
             </div>
 
             <!-- Блок «Отзывы довольных родственников» -->
-            <div class="py-16 lg:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
                 <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
                     <div>
                         <span class="text-ash text-xs font-bold uppercase tracking-[0.25em]">Репутация</span>
                         <h2 class="font-serif text-3xl sm:text-4xl font-bold text-purewhite mt-2">Отзывы довольных родственников</h2>
                     </div>
-                    <a href="#booking" data-nav="booking" class="text-xs uppercase tracking-widest text-purewhite underline underline-offset-4 hover:text-ash">Оформить предзаказ →</a>
+                    <a href="#booking" class="text-xs uppercase tracking-widest text-purewhite underline underline-offset-4 hover:text-ash">Оформить предзаказ →</a>
                 </div>
 
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -319,7 +300,7 @@
 
                     <div class="p-7 rounded-2xl bg-void border border-graphite flex flex-col justify-between">
                         <p class="text-sm text-silver italic leading-relaxed mb-6">
-                            «Заказывали дедушке пакет с очисткой истории браузера и арендой загадочного незнакомца в чёрном пальто. Сотрудники бюро сработали быстрее скорой. Рекомендуем всей семьёй!»
+                            «Заказывали дедушке пакет с очисткой истории браузера и тремя профессиональными плакальщицами. Сотрудники бюро сработали быстрее скорой. Рекомендуем всей семьёй!»
                         </p>
                         <div class="pt-4 border-t border-graphite flex items-center justify-between">
                             <div>
@@ -353,13 +334,13 @@
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span class="text-ash text-xs font-bold uppercase tracking-[0.25em]">Тарифная сетка</span>
                 <h1 class="font-serif text-4xl sm:text-5xl font-bold text-purewhite mt-3 mb-4">Пакеты закрытия этапа</h1>
-                <p class="text-ash text-sm sm:text-base">Пять уровней торжественности: от спартанского минимализма до выезда бригады в чёрных олимпийках.</p>
+                <p class="text-ash text-sm sm:text-base">Четыре уровня торжественности: от спартанского минимализма до полного ухода в цифровую нирвану.</p>
             </div>
 
-            <!-- 5 карточек тарифов (3 сверху + 2 снизу на больших экранах) -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 mb-20">
+            <!-- 4 карточки тарифов -->
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6 mb-20">
                 <!-- 1. Базовый этап -->
-                <div class="lg:col-span-2 group rounded-2xl bg-charcoal border border-graphite p-7 flex flex-col justify-between hover:bg-purewhite hover:text-pureblack hover:border-purewhite transition-all duration-300">
+                <div class="group rounded-2xl bg-charcoal border border-graphite p-7 flex flex-col justify-between hover:bg-purewhite hover:text-pureblack hover:border-purewhite transition-all duration-300">
                     <div>
                         <div class="flex items-center justify-between mb-5">
                             <span class="px-2.5 py-1 rounded bg-void text-silver group-hover:bg-pureblack group-hover:text-purewhite text-[10px] font-bold uppercase tracking-wider">MVP</span>
@@ -368,25 +349,25 @@
                         <h3 class="font-serif text-2xl font-bold text-purewhite group-hover:text-pureblack mb-2">Базовый этап</h3>
                         <p class="text-xs text-ash group-hover:text-graphite mb-6">Лаконичный уход без лишнего шума, пафосных речей и фуршета.</p>
                         <div class="mb-6 pb-5 border-b border-graphite group-hover:border-silver">
-                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">19 900 ₽</span>
+                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">9 990 ₽</span>
                             <span class="block text-[11px] text-ash group-hover:text-graphite mt-1">Единоразовый платёж</span>
                         </div>
                         <ul class="space-y-3 text-xs text-silver group-hover:text-charcoal mb-8">
-                            <li>— Картонный эко-бокс из 5-слойного гофрокартона</li>
-                            <li>— Стандартная академическая тишина</li>
-                            <li>— Базовое монохромное оформление</li>
+                            <li>— Эко-бокс из 5-слойного гофрокартона</li>
+                            <li>— Соло одного меланхоличного баяниста</li>
+                            <li>— Фуршет с лапшой быстрого приготовления</li>
                             <li>— Статус «Был в сети недавно»</li>
                         </ul>
                     </div>
-                    <button onclick="selectTariffAndBook('Базовый этап', 19900)" class="w-full py-3.5 px-4 rounded-xl bg-void text-purewhite border border-graphite group-hover:bg-pureblack group-hover:text-purewhite group-hover:border-pureblack font-bold text-xs uppercase tracking-widest transition-all">
+                    <button onclick="selectTariffAndBook('Базовый этап', 9990)" class="w-full py-3.5 px-4 rounded-xl bg-void text-purewhite border border-graphite group-hover:bg-pureblack group-hover:text-purewhite group-hover:border-pureblack font-bold text-xs uppercase tracking-widest transition-all">
                         Выбрать тариф
                     </button>
                 </div>
 
                 <!-- 2. Продвинутый финал -->
-                <div class="lg:col-span-2 group rounded-2xl bg-void border-2 border-purewhite p-7 flex flex-col justify-between relative hover:bg-purewhite hover:text-pureblack transition-all duration-300">
+                <div class="group rounded-2xl bg-void border-2 border-purewhite p-7 flex flex-col justify-between relative hover:bg-purewhite hover:text-pureblack transition-all duration-300">
                     <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded bg-purewhite text-pureblack group-hover:bg-pureblack group-hover:text-purewhite text-[10px] font-extrabold uppercase tracking-widest">
-                        ХИТ
+                        Хит сезона
                     </div>
                     <div>
                         <div class="flex items-center justify-between mb-5">
@@ -396,97 +377,67 @@
                         <h3 class="font-serif text-2xl font-bold text-purewhite group-hover:text-pureblack mb-2">Продвинутый финал</h3>
                         <p class="text-xs text-ash group-hover:text-graphite mb-6">Солидное закрытие биографии, за которое не стыдно перед отделом.</p>
                         <div class="mb-6 pb-5 border-b border-graphite group-hover:border-silver">
-                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">49 900 ₽</span>
+                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">69 000 ₽</span>
                             <span class="block text-[11px] text-ash group-hover:text-graphite mt-1">Включая бережный вынос</span>
                         </div>
                         <ul class="space-y-3 text-xs text-silver group-hover:text-charcoal mb-8">
-                            <li>— Лакированный матовый саркофаг</li>
-                            <li>— Саундтрек на выбор (включая Windows XP)</li>
-                            <li>— Полная чистка истории браузера</li>
+                            <li>— Матовый дубовый корпус с подушкой Memory Foam</li>
                             <li>— Два чёрно-белых венка «Задачи закрыты»</li>
+                            <li>— Модератор церемонии с бархатным баритоном</li>
+                            <li>— Очистка истории браузера на 1 устройстве</li>
                         </ul>
                     </div>
-                    <button onclick="selectTariffAndBook('Продвинутый финал', 49900)" class="w-full py-3.5 px-4 rounded-xl bg-purewhite text-pureblack group-hover:bg-pureblack group-hover:text-purewhite font-bold text-xs uppercase tracking-widest transition-all">
+                    <button onclick="selectTariffAndBook('Продвинутый финал', 69000)" class="w-full py-3.5 px-4 rounded-xl bg-purewhite text-pureblack group-hover:bg-pureblack group-hover:text-purewhite font-bold text-xs uppercase tracking-widest transition-all">
                         Выбрать тариф
                     </button>
                 </div>
 
                 <!-- 3. Легендарный уход -->
-                <div class="lg:col-span-2 group rounded-2xl bg-charcoal border border-graphite p-7 flex flex-col justify-between hover:bg-purewhite hover:text-pureblack hover:border-purewhite transition-all duration-300">
+                <div class="group rounded-2xl bg-charcoal border border-graphite p-7 flex flex-col justify-between hover:bg-purewhite hover:text-pureblack hover:border-purewhite transition-all duration-300">
                     <div>
                         <div class="flex items-center justify-between mb-5">
                             <span class="px-2.5 py-1 rounded bg-void text-silver group-hover:bg-pureblack group-hover:text-purewhite text-[10px] font-bold uppercase tracking-wider">ELITE</span>
                             <span class="font-mono text-xs opacity-60">03</span>
                         </div>
                         <h3 class="font-serif text-2xl font-bold text-purewhite group-hover:text-pureblack mb-2">Легендарный уход</h3>
-                        <p class="text-xs text-ash group-hover:text-graphite mb-6">Громкий релиз с резонансом в прессе и живым духовым соло.</p>
+                        <p class="text-xs text-ash group-hover:text-graphite mb-6">Громкий релиз с резонансом в прессе и струнным квартетом.</p>
                         <div class="mb-6 pb-5 border-b border-graphite group-hover:border-silver">
-                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">119 000 ₽</span>
+                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">420 000 ₽</span>
                             <span class="block text-[11px] text-ash group-hover:text-graphite mt-1">Возможна оплата опционами</span>
                         </div>
                         <ul class="space-y-3 text-xs text-silver group-hover:text-charcoal mb-8">
-                            <li>— Мраморный монолит с ручной полировкой</li>
-                            <li>— Живой оркестр с грустным тромбоном</li>
-                            <li>— Удаление всех переписок и облачных архивов</li>
+                            <li>— Карбоновый саркофаг с климат-контролем</li>
+                            <li>— 3 профессиональные плакальщицы из драмтеатра</li>
                             <li>— Чёрно-белый стрим в 4K для удалёнщиков</li>
+                            <li>— Гравировка QR-кода на монументе</li>
                         </ul>
                     </div>
-                    <button onclick="selectTariffAndBook('Легендарный уход', 119000)" class="w-full py-3.5 px-4 rounded-xl bg-void text-purewhite border border-graphite group-hover:bg-pureblack group-hover:text-purewhite group-hover:border-pureblack font-bold text-xs uppercase tracking-widest transition-all">
+                    <button onclick="selectTariffAndBook('Легендарный уход', 420000)" class="w-full py-3.5 px-4 rounded-xl bg-void text-purewhite border border-graphite group-hover:bg-pureblack group-hover:text-purewhite group-hover:border-pureblack font-bold text-xs uppercase tracking-widest transition-all">
                         Выбрать тариф
                     </button>
                 </div>
 
-                <!-- 4. Заказать спортиков (СПЕЦТАРИФ) -->
-                <div class="lg:col-span-3 group rounded-2xl bg-void border-2 border-purewhite p-7 flex flex-col justify-between relative hover:bg-purewhite hover:text-pureblack transition-all duration-300">
-                    <div class="absolute -top-3 left-6 px-3 py-0.5 rounded bg-purewhite text-pureblack group-hover:bg-pureblack group-hover:text-purewhite text-[10px] font-extrabold uppercase tracking-widest">
-                        СПЕЦТАРИФ
-                    </div>
+                <!-- 4. Режим бога (VIP) -->
+                <div class="group rounded-2xl bg-charcoal border border-graphite p-7 flex flex-col justify-between hover:bg-purewhite hover:text-pureblack hover:border-purewhite transition-all duration-300">
                     <div>
                         <div class="flex items-center justify-between mb-5">
-                            <span class="px-2.5 py-1 rounded bg-charcoal text-purewhite group-hover:bg-pureblack group-hover:text-purewhite text-[10px] font-bold uppercase tracking-wider">SPORT SQUAD</span>
+                            <span class="px-2.5 py-1 rounded bg-purewhite text-pureblack group-hover:bg-pureblack group-hover:text-purewhite text-[10px] font-extrabold uppercase tracking-wider">GOD MODE</span>
                             <span class="font-mono text-xs opacity-60">04</span>
-                        </div>
-                        <h3 class="font-serif text-2xl font-bold text-purewhite group-hover:text-pureblack mb-2">Заказать спортиков</h3>
-                        <p class="text-xs text-ash group-hover:text-graphite mb-6">Максимальный авторитет на проводах: никто не посмеет улыбнуться или сказать лишнего.</p>
-                        <div class="mb-6 pb-5 border-b border-graphite group-hover:border-silver">
-                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">77 700 ₽</span>
-                            <span class="block text-[11px] text-ash group-hover:text-graphite mt-1">Выезд бригады по первому сигналу</span>
-                        </div>
-                        <ul class="space-y-3 text-xs text-silver group-hover:text-charcoal mb-8">
-                            <li>— Бригада из 4 суровых парней в чёрных олимпийках с тремя полосками</li>
-                            <li>— Тонированный кортеж на пневме с басовитым фонком</li>
-                            <li>— Мрачное молчание и суровые взгляды у оградки</li>
-                            <li>— Контроль дисциплины: чтобы никто не улыбался и не лез без очереди</li>
-                            <li>— Полное силовое сопровождение колонны до поминок</li>
-                        </ul>
-                    </div>
-                    <button onclick="selectTariffAndBook('Заказать спортиков', 77700)" class="w-full py-3.5 px-4 rounded-xl bg-purewhite text-pureblack group-hover:bg-pureblack group-hover:text-purewhite font-bold text-xs uppercase tracking-widest transition-all">
-                        Выбрать тариф
-                    </button>
-                </div>
-
-                <!-- 5. Режим бога (VIP) -->
-                <div class="lg:col-span-3 group rounded-2xl bg-charcoal border border-graphite p-7 flex flex-col justify-between hover:bg-purewhite hover:text-pureblack hover:border-purewhite transition-all duration-300">
-                    <div>
-                        <div class="flex items-center justify-between mb-5">
-                            <span class="px-2.5 py-1 rounded bg-purewhite text-pureblack group-hover:bg-pureblack group-hover:text-purewhite text-[10px] font-extrabold uppercase tracking-wider">VIP GOD MODE</span>
-                            <span class="font-mono text-xs opacity-60">05</span>
                         </div>
                         <h3 class="font-serif text-2xl font-bold text-purewhite group-hover:text-pureblack mb-2">Режим бога</h3>
                         <p class="text-xs text-ash group-hover:text-graphite mb-6">Абсолютный монолит. Вы уходите так, что город перекрывают на день.</p>
                         <div class="mb-6 pb-5 border-b border-graphite group-hover:border-silver">
-                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">333 000 ₽</span>
+                            <span class="text-3xl font-extrabold text-purewhite group-hover:text-pureblack">1 990 000 ₽</span>
                             <span class="block text-[11px] text-ash group-hover:text-graphite mt-1">VIP-консьерж 24/7 до и после</span>
                         </div>
                         <ul class="space-y-3 text-xs text-silver group-hover:text-charcoal mb-8">
-                            <li>— Обсидиановый саркофаг с зеркальной полировкой</li>
-                            <li>— Выкуп целого сектора на территории бюро</li>
-                            <li>— Торжественный запуск праха в стратосферу</li>
-                            <li>— Пожизненная подписка на абсолютную тишину</li>
-                            <li>— Полная зачистка цифрового следа в мировой сети</li>
+                            <li>— Монолит из полированного обсидиана</li>
+                            <li>— Развеивание праха эскадрильей дронов</li>
+                            <li>— Полная зачистка цифрового следа в сети</li>
+                            <li>— Автоответчик-нейросеть в ваших чатах на 5 лет</li>
                         </ul>
                     </div>
-                    <button onclick="selectTariffAndBook('Режим бога', 333000)" class="w-full py-3.5 px-4 rounded-xl bg-void text-purewhite border border-graphite group-hover:bg-pureblack group-hover:text-purewhite group-hover:border-pureblack font-bold text-xs uppercase tracking-widest transition-all">
+                    <button onclick="selectTariffAndBook('Режим бога', 1990000)" class="w-full py-3.5 px-4 rounded-xl bg-void text-purewhite border border-graphite group-hover:bg-pureblack group-hover:text-purewhite group-hover:border-pureblack font-bold text-xs uppercase tracking-widest transition-all">
                         Выбрать тариф
                     </button>
                 </div>
@@ -496,60 +447,54 @@
             <div class="rounded-2xl bg-void border border-graphite overflow-hidden">
                 <div class="p-6 sm:p-8 border-b border-graphite">
                     <h2 class="font-serif text-2xl font-bold text-purewhite">Сравнительная матрица опций</h2>
-                    <p class="text-xs text-ash mt-1">Подробная спецификация всех 5 уровней финального сервиса</p>
+                    <p class="text-xs text-ash mt-1">Подробная спецификация каждого уровня финального сервиса</p>
                 </div>
                 <div class="overflow-x-auto">
                     <table class="w-full text-left border-collapse text-xs">
                         <thead>
                             <tr class="border-b border-graphite bg-charcoal text-purewhite uppercase tracking-wider">
                                 <th class="py-4 px-6 font-bold">Параметр / Опция</th>
-                                <th class="py-4 px-3 font-bold text-center">Базовый этап</th>
-                                <th class="py-4 px-3 font-bold text-center">Продвинутый финал</th>
-                                <th class="py-4 px-3 font-bold text-center">Легендарный уход</th>
-                                <th class="py-4 px-3 font-bold text-center">Заказать спортиков</th>
-                                <th class="py-4 px-3 font-bold text-center">Режим бога</th>
+                                <th class="py-4 px-4 font-bold text-center">Базовый этап</th>
+                                <th class="py-4 px-4 font-bold text-center">Продвинутый финал</th>
+                                <th class="py-4 px-4 font-bold text-center">Легендарный уход</th>
+                                <th class="py-4 px-4 font-bold text-center">Режим бога</th>
                             </tr>
                         </thead>
                         <tbody class="divide-y divide-graphite text-silver">
                             <tr>
-                                <td class="py-4 px-6 font-medium text-purewhite">Стоимость пакета</td>
-                                <td class="py-4 px-3 text-center font-mono">19 900 ₽</td>
-                                <td class="py-4 px-3 text-center font-mono">49 900 ₽</td>
-                                <td class="py-4 px-3 text-center font-mono">119 000 ₽</td>
-                                <td class="py-4 px-3 text-center font-mono font-bold text-purewhite">77 700 ₽</td>
-                                <td class="py-4 px-3 text-center font-mono font-bold text-purewhite">333 000 ₽</td>
+                                <td class="py-4 px-6 font-medium text-purewhite">Материал капсулы</td>
+                                <td class="py-4 px-4 text-center">Гофрокартон</td>
+                                <td class="py-4 px-4 text-center">Чёрный дуб</td>
+                                <td class="py-4 px-4 text-center">Карбон</td>
+                                <td class="py-4 px-4 text-center font-bold text-purewhite">Обсидиан</td>
                             </tr>
                             <tr>
-                                <td class="py-4 px-6 font-medium text-purewhite">Материал капсулы / бокса</td>
-                                <td class="py-4 px-3 text-center">Картонный эко-бокс</td>
-                                <td class="py-4 px-3 text-center">Матовый саркофаг</td>
-                                <td class="py-4 px-3 text-center">Мраморный монолит</td>
-                                <td class="py-4 px-3 text-center">Чёрный матовый с полосами</td>
-                                <td class="py-4 px-3 text-center font-bold text-purewhite">Обсидиан</td>
+                                <td class="py-4 px-6 font-medium text-purewhite">Очистка истории браузера</td>
+                                <td class="py-4 px-4 text-center text-ash">—</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓ (1 устройство)</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓ (Все гаджеты)</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓ (Полная зачистка)</td>
                             </tr>
                             <tr>
-                                <td class="py-4 px-6 font-medium text-purewhite">Звуковое сопровождение</td>
-                                <td class="py-4 px-3 text-center">Стандартная тишина</td>
-                                <td class="py-4 px-3 text-center">Саундтрек на выбор</td>
-                                <td class="py-4 px-3 text-center">Оркестр + тромбон</td>
-                                <td class="py-4 px-3 text-center text-purewhite">Басовитый фонк из кортежа</td>
-                                <td class="py-4 px-3 text-center text-purewhite">Пожизненная тишина</td>
+                                <td class="py-4 px-6 font-medium text-purewhite">Профессиональные плакальщицы</td>
+                                <td class="py-4 px-4 text-center text-ash">—</td>
+                                <td class="py-4 px-4 text-center text-ash">—</td>
+                                <td class="py-4 px-4 text-center text-purewhite">3 актрисы</td>
+                                <td class="py-4 px-4 text-center text-purewhite">Хор (12 человек)</td>
                             </tr>
                             <tr>
-                                <td class="py-4 px-6 font-medium text-purewhite">Контроль порядка и взгляды</td>
-                                <td class="py-4 px-3 text-center text-ash">—</td>
-                                <td class="py-4 px-3 text-center text-ash">—</td>
-                                <td class="py-4 px-3 text-center text-ash">—</td>
-                                <td class="py-4 px-3 text-center text-purewhite">✓ (4 спортика в олимпийках)</td>
-                                <td class="py-4 px-3 text-center text-purewhite">✓ (Выкуп сектора)</td>
+                                <td class="py-4 px-6 font-medium text-purewhite">Чёрно-белый стрим 4K</td>
+                                <td class="py-4 px-4 text-center text-ash">—</td>
+                                <td class="py-4 px-4 text-center text-ash">—</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓ + Запись на флешку</td>
                             </tr>
                             <tr>
-                                <td class="py-4 px-6 font-medium text-purewhite">Цифровая зачистка</td>
-                                <td class="py-4 px-3 text-center text-ash">—</td>
-                                <td class="py-4 px-3 text-center text-purewhite">✓ (История браузера)</td>
-                                <td class="py-4 px-3 text-center text-purewhite">✓ (Переписки и облака)</td>
-                                <td class="py-4 px-3 text-center text-purewhite">✓ (Удаление лишних чатов)</td>
-                                <td class="py-4 px-3 text-center text-purewhite">✓ (Полная + стратосфера)</td>
+                                <td class="py-4 px-6 font-medium text-purewhite">Бессрочная заморозка цены</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓</td>
+                                <td class="py-4 px-4 text-center text-purewhite">✓</td>
                             </tr>
                         </tbody>
                     </table>
@@ -710,7 +655,7 @@
                                 <span id="builder-total-price" class="font-serif text-3xl sm:text-4xl font-extrabold text-purewhite">5 000 ₽</span>
                             </div>
 
-                            <button type="button" onclick="saveBuilderAndBook()" class="w-full py-4 px-6 rounded-xl bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-widest transition-all">
+                            <button onclick="saveBuilderAndBook()" class="w-full py-4 px-6 rounded-xl bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-widest transition-all">
                                 Зафиксировать сборку →
                             </button>
                         </div>
@@ -720,20 +665,19 @@
         </section>
 
         <!-- ===================================================================== -->
-        <!-- СТРАНИЦА 4: КАТАЛОГ АТРИБУТИКИ И УСЛУГ (#catalog) -->
+        <!-- СТРАНИЦА 4: КАТАЛОГ АТРИБУТИКИ (#catalog) -->
         <!-- ===================================================================== -->
         <section id="page-catalog" class="page-view hidden page-transition py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
                 <div>
-                    <span class="text-ash text-xs font-bold uppercase tracking-[0.25em]">Концепт-стор и сопровождение</span>
-                    <h1 class="font-serif text-4xl sm:text-5xl font-bold text-purewhite mt-3 mb-2">Каталог атрибутики и услуг</h1>
-                    <p class="text-ash text-sm">Монументы, текстиль, цифровые артефакты и услуга «Аренда близких», если некому прийти на релиз.</p>
+                    <span class="text-ash text-xs font-bold uppercase tracking-[0.25em]">Концепт-стор</span>
+                    <h1 class="font-serif text-4xl sm:text-5xl font-bold text-purewhite mt-3 mb-2">Каталог атрибутики</h1>
+                    <p class="text-ash text-sm">Лимитированный мерч, монументы и цифровые артефакты в строгой чёрно-белой палитре.</p>
                 </div>
 
                 <!-- Фильтр категорий -->
                 <div class="flex flex-wrap gap-2" id="catalog-filters">
                     <button onclick="filterCatalog('all')" data-cat="all" class="filter-btn px-4 py-2 rounded-lg bg-purewhite text-pureblack border border-purewhite text-xs font-bold uppercase tracking-wider transition-all">Все</button>
-                    <button onclick="filterCatalog('relatives')" data-cat="relatives" class="filter-btn px-4 py-2 rounded-lg bg-void text-ash border border-graphite hover:text-purewhite text-xs font-bold uppercase tracking-wider transition-all">Аренда близких</button>
                     <button onclick="filterCatalog('monuments')" data-cat="monuments" class="filter-btn px-4 py-2 rounded-lg bg-void text-ash border border-graphite hover:text-purewhite text-xs font-bold uppercase tracking-wider transition-all">Монументы</button>
                     <button onclick="filterCatalog('textile')" data-cat="textile" class="filter-btn px-4 py-2 rounded-lg bg-void text-ash border border-graphite hover:text-purewhite text-xs font-bold uppercase tracking-wider transition-all">Текстиль</button>
                     <button onclick="filterCatalog('digital')" data-cat="digital" class="filter-btn px-4 py-2 rounded-lg bg-void text-ash border border-graphite hover:text-purewhite text-xs font-bold uppercase tracking-wider transition-all">Цифровое наследие</button>
@@ -749,12 +693,12 @@
                 <!-- Блок корзины справа -->
                 <div class="lg:col-span-4 sticky top-28 rounded-2xl bg-void border border-graphite p-6 sm:p-7">
                     <div class="flex items-center justify-between pb-4 mb-5 border-b border-graphite">
-                        <h2 class="font-serif text-xl font-bold text-purewhite">Корзина заказа</h2>
+                        <h2 class="font-serif text-xl font-bold text-purewhite">Корзина атрибутики</h2>
                         <span id="cart-items-badge" class="px-2.5 py-0.5 rounded bg-charcoal border border-graphite text-xs font-mono text-purewhite">0 шт.</span>
                     </div>
 
                     <div id="cart-items-container" class="space-y-3 mb-6 min-h-[140px] max-h-[340px] overflow-y-auto pr-1">
-                        <div class="text-xs text-ash text-center py-10">Корзина пуста. Выберите атрибутику или аренду близких для вечности.</div>
+                        <div class="text-xs text-ash text-center py-10">Корзина пуста. Выберите что-нибудь для вечности.</div>
                     </div>
 
                     <div class="pt-4 border-t border-graphite space-y-4">
@@ -763,7 +707,7 @@
                             <span id="cart-total-price" class="font-serif text-2xl font-extrabold text-purewhite">0 ₽</span>
                         </div>
 
-                        <button type="button" onclick="checkoutCartToBooking()" id="checkout-cart-btn" disabled class="w-full py-3.5 px-5 rounded-xl bg-purewhite text-pureblack disabled:opacity-30 disabled:pointer-events-none hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-widest transition-all">
+                        <button onclick="checkoutCartToBooking()" id="checkout-cart-btn" disabled class="w-full py-3.5 px-5 rounded-xl bg-purewhite text-pureblack disabled:opacity-30 disabled:pointer-events-none hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-widest transition-all">
                             Оформить с заказом →
                         </button>
                     </div>
@@ -784,17 +728,7 @@
             <!-- Интерактивный аккордеон -->
             <div class="space-y-3 mb-20" id="faq-accordion">
                 <div class="faq-item rounded-2xl bg-void border border-graphite overflow-hidden">
-                    <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
-                        <span class="font-serif text-lg font-bold text-purewhite">Что делать, если у меня нет близких и некому прийти на церемонию?</span>
-                        <span class="faq-icon font-mono text-xl text-purewhite transition-transform">+</span>
-                    </button>
-                    <div class="faq-content hidden px-6 pb-6 text-sm text-ash leading-relaxed border-t border-graphite/50 pt-4">
-                        В разделе «Каталог атрибутики» (вкладка «Аренда близких») вы можете добавить в корзину профессиональных актёров прощания: от молчаливого загадочного незнакомца в чёрном пальто до делегации братвы по цеху. Все гости работают по строгому договору NDA и создают безупречную репутацию резидента.
-                    </div>
-                </div>
-
-                <div class="faq-item rounded-2xl bg-void border border-graphite overflow-hidden">
-                    <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
                         <span class="font-serif text-lg font-bold text-purewhite">Какие гарантии даёт бюро «Этап жизни»?</span>
                         <span class="faq-icon font-mono text-xl text-purewhite transition-transform">+</span>
                     </button>
@@ -804,7 +738,7 @@
                 </div>
 
                 <div class="faq-item rounded-2xl bg-void border border-graphite overflow-hidden">
-                    <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
                         <span class="font-serif text-lg font-bold text-purewhite">Работает ли беспроцентная рассрочка 0-0-24?</span>
                         <span class="faq-icon font-mono text-xl text-purewhite transition-transform">+</span>
                     </button>
@@ -814,7 +748,7 @@
                 </div>
 
                 <div class="faq-item rounded-2xl bg-void border border-graphite overflow-hidden">
-                    <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
                         <span class="font-serif text-lg font-bold text-purewhite">Можно ли перенести дату закрытия этапа, если я передумал?</span>
                         <span class="faq-icon font-mono text-xl text-purewhite transition-transform">+</span>
                     </button>
@@ -824,22 +758,12 @@
                 </div>
 
                 <div class="faq-item rounded-2xl bg-void border border-graphite overflow-hidden">
-                    <button type="button" onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
+                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
                         <span class="font-serif text-lg font-bold text-purewhite">Как технически происходит удаление переписок и истории браузера?</span>
                         <span class="faq-icon font-mono text-xl text-purewhite transition-transform">+</span>
                     </button>
                     <div class="faq-content hidden px-6 pb-6 text-sm text-ash leading-relaxed border-t border-graphite/50 pt-4">
                         После активации тревожного протокола наш дежурный инженер по цифровой гигиене производит глубокое форматирование кэша, закрывает 148 вкладок «почитать на выходных» и удаляет секретные папки с мемами, заменяя их на папку «Рецепты пирогов».
-                    </div>
-                </div>
-
-                <div class="faq-item rounded-2xl bg-void border border-graphite overflow-hidden">
-                    <button onclick="toggleFaq(this)" class="w-full p-6 text-left flex items-center justify-between gap-4 hover:bg-charcoal transition-colors">
-                        <span class="font-serif text-lg font-bold text-purewhite">Как работает услуга «Аренда близких» и спецтариф «Заказать спортиков»?</span>
-                        <span class="faq-icon font-mono text-xl text-purewhite transition-transform">+</span>
-                    </button>
-                    <div class="faq-content hidden px-6 pb-6 text-sm text-ash leading-relaxed border-t border-graphite/50 pt-4">
-                        Если некому создать массовку или, наоборот, нужно обеспечить железную дисциплину на проводах — вы можете добавить профессиональных актёров из раздела «Аренда близких» в корзину или выбрать тариф «Заказать спортиков». Бригада из 4 парней в чёрных олимпийках с тремя полосками прибудет на тонированном кортеже, проследит, чтобы никто не улыбался и не лез без очереди, и сопроводит колонну до самых поминок.
                     </div>
                 </div>
             </div>
@@ -854,7 +778,7 @@
                             <h3 class="font-serif text-xl font-bold text-purewhite mb-2">Публичная оферта на вечность</h3>
                             <p class="text-xs text-ash leading-relaxed mb-6">Регламентирует права и обязанности сторон при переходе резидента в статус «Вне сети навсегда».</p>
                         </div>
-                        <button type="button" onclick="openDocModal('offer')" class="w-full py-3 px-4 rounded-xl bg-void border border-purewhite text-purewhite hover:bg-purewhite hover:text-pureblack text-xs font-bold uppercase tracking-widest transition-all">
+                        <button onclick="openDocModal('offer')" class="w-full py-3 px-4 rounded-xl bg-void border border-purewhite text-purewhite hover:bg-purewhite hover:text-pureblack text-xs font-bold uppercase tracking-widest transition-all">
                             Открыть документ
                         </button>
                     </div>
@@ -865,7 +789,7 @@
                             <h3 class="font-serif text-xl font-bold text-purewhite mb-2">Политика конфиденциальности после релиза</h3>
                             <p class="text-xs text-ash leading-relaxed mb-6">Гарантия неразглашения ваших поисковых запросов, паролей от Wi-Fi и списка невыполненных обещаний.</p>
                         </div>
-                        <button type="button" onclick="openDocModal('privacy')" class="w-full py-3 px-4 rounded-xl bg-void border border-purewhite text-purewhite hover:bg-purewhite hover:text-pureblack text-xs font-bold uppercase tracking-widest transition-all">
+                        <button onclick="openDocModal('privacy')" class="w-full py-3 px-4 rounded-xl bg-void border border-purewhite text-purewhite hover:bg-purewhite hover:text-pureblack text-xs font-bold uppercase tracking-widest transition-all">
                             Открыть документ
                         </button>
                     </div>
@@ -900,15 +824,15 @@
                         <div>
                             <label for="booking-package-select" class="block text-xs font-bold uppercase tracking-wider text-silver mb-2">Выбранный пакет / Сборка</label>
                             <select id="booking-package-select" onchange="liveUpdateCertificate()" class="w-full px-4 py-3 rounded-xl bg-charcoal border border-graphite text-purewhite text-sm focus:outline-none focus:border-purewhite">
-                                <option value="Тариф «Базовый этап» — 19 900 ₽">Тариф «Базовый этап» — 19 900 ₽</option>
-                                <option value="Тариф «Продвинутый финал» — 49 900 ₽" selected>Тариф «Продвинутый финал» — 49 900 ₽</option>
-                                <option value="Тариф «Легендарный уход» — 119 000 ₽">Тариф «Легендарный уход» — 119 000 ₽</option>
-                                <option value="Спецтариф «Заказать спортиков» — 77 700 ₽">Спецтариф «Заказать спортиков» — 77 700 ₽</option>
-                                <option value="VIP «Режим бога» — 333 000 ₽">VIP «Режим бога» — 333 000 ₽</option>
+                                <option value="Тариф «Базовый этап» — 9 990 ₽">Тариф «Базовый этап» — 9 990 ₽</option>
+                                <option value="Тариф «Продвинутый финал» — 69 000 ₽" selected>Тариф «Продвинутый финал» — 69 000 ₽</option>
+                                <option value="Тариф «Легендарный уход» — 420 000 ₽">Тариф «Легендарный уход» — 420 000 ₽</option>
+                                <option value="VIP «Режим бога» — 1 990 000 ₽">VIP «Режим бога» — 1 990 000 ₽</option>
                             </select>
                         </div>
 
                         <!-- Отображение прикреплённых товаров из корзины (если есть) -->
+                        <div id="booking-attached-cart-box" class="hidden p-4 rounded-xl bg-charcoal border border-graphite">
                             <div class="flex items-center justify-between mb-1.5">
                                 <span class="text-[10px] font-bold uppercase tracking-widest text-purewhite">Прикреплённый заказ из каталога:</span>
                                 <button type="button" onclick="clearAttachedCart()" class="text-[10px] uppercase text-ash hover:text-purewhite underline">Убрать</button>
@@ -976,7 +900,7 @@
                                     Александр Сергеевич
                                 </div>
                                 <div class="space-y-2 text-xs sm:text-sm text-charcoal">
-                                    <div>Конфигурация: <strong id="cert-holder-package" class="text-pureblack">Тариф «Продвинутый финал» — 49 900 ₽</strong></div>
+                                    <div>Конфигурация: <strong id="cert-holder-package" class="text-pureblack">Тариф «Продвинутый финал» — 69 000 ₽</strong></div>
                                     <div id="cert-holder-cart-line" class="hidden">Дополнительно: <strong id="cert-holder-cart" class="text-pureblack"></strong></div>
                                     <div>Локация: <strong id="cert-holder-sector" class="text-pureblack">Сектор №404 (Тихая гавань)</strong></div>
                                     <div class="pt-2 italic font-serif text-base text-pureblack" id="cert-holder-epitaph">«Ушёл в оффлайн, просьба не тегать»</div>
@@ -1017,10 +941,10 @@
 
                     <!-- Кнопки действий под сертификатом -->
                     <div class="mt-6 flex flex-col sm:flex-row gap-3">
-                        <button type="button" onclick="window.print()" class="flex-1 py-4 px-6 rounded-xl bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-widest transition-all flex items-center justify-center gap-2">
+                        <button onclick="window.print()" class="flex-1 py-4 px-6 rounded-xl bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite font-bold text-xs uppercase tracking-widest transition-all flex items-center justify-center gap-2">
                             <span>Печать / Сохранить в PDF</span>
                         </button>
-                        <button type="button" onclick="copyCertDetails()" id="copy-cert-details-btn" class="flex-1 py-4 px-6 rounded-xl bg-void text-purewhite hover:bg-purewhite hover:text-pureblack border border-graphite hover:border-purewhite font-bold text-xs uppercase tracking-widest transition-all">
+                        <button onclick="copyCertDetails()" id="copy-cert-details-btn" class="flex-1 py-4 px-6 rounded-xl bg-void text-purewhite hover:bg-purewhite hover:text-pureblack border border-graphite hover:border-purewhite font-bold text-xs uppercase tracking-widest transition-all">
                             Скопировать данные бланка
                         </button>
                     </div>
@@ -1035,7 +959,7 @@
         <div class="max-w-7xl mx-auto">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-graphite">
                 <div>
-                    <a href="#home" data-nav="home" class="flex items-center gap-3 mb-4 group">
+                    <a href="#home" class="flex items-center gap-3 mb-4 group">
                         <div class="w-9 h-9 rounded-md bg-pureblack text-purewhite border border-purewhite group-hover:bg-purewhite group-hover:text-pureblack transition-colors flex items-center justify-center p-1.5">
                             <svg viewBox="0 0 64 64" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <line x1="32" y1="6" x2="32" y2="11" stroke="currentColor" stroke-width="3"/>
@@ -1056,20 +980,20 @@
                 <div>
                     <div class="text-xs font-bold uppercase tracking-widest text-purewhite mb-4">Навигация по бюро</div>
                     <div class="grid grid-cols-2 gap-2 text-xs text-ash">
-                        <a href="#home" data-nav="home" class="hover:text-purewhite transition-colors">Главная</a>
-                        <a href="#catalog" data-nav="catalog" class="hover:text-purewhite transition-colors">Каталог атрибутики</a>
-                        <a href="#tariffs" data-nav="tariffs" class="hover:text-purewhite transition-colors">Тарифы</a>
-                        <a href="#faq" data-nav="faq" class="hover:text-purewhite transition-colors">FAQ и Документы</a>
-                        <a href="#builder" data-nav="builder" class="hover:text-purewhite transition-colors">Конструктор</a>
-                        <a href="#booking" data-nav="booking" class="hover:text-purewhite transition-colors">Бронь и Сертификат</a>
+                        <a href="#home" class="hover:text-purewhite transition-colors">Главная</a>
+                        <a href="#catalog" class="hover:text-purewhite transition-colors">Каталог атрибутики</a>
+                        <a href="#tariffs" class="hover:text-purewhite transition-colors">Тарифы</a>
+                        <a href="#faq" class="hover:text-purewhite transition-colors">FAQ и Документы</a>
+                        <a href="#builder" class="hover:text-purewhite transition-colors">Конструктор</a>
+                        <a href="#booking" class="hover:text-purewhite transition-colors">Бронь и Сертификат</a>
                     </div>
                 </div>
 
                 <div>
                     <div class="text-xs font-bold uppercase tracking-widest text-purewhite mb-4">Дежурный штаб</div>
-                    <p class="text-xs text-ash mb-1.5">Владелец: <span class="text-purewhite">Фокина Екатерина Валерьевна</span></p>
-                    <p class="text-xs text-ash mb-1.5">Локация: <span class="text-purewhite">ГАПОУ СО «ТЛК им. Н. И. Кузнецова»</span></p>
-                    <p class="text-xs text-ash">Круглосуточная линия тишины: <a href="tel:+79995605629" class="text-purewhite font-mono hover:underline">+79995605629</a></p>
+                    <p class="text-xs text-ash mb-2">Круглосуточная линия тишины: <a href="tel:+79995605629" class="text-purewhite font-mono hover:underline">+79995605629</a></p>
+                    <p class="text-xs text-ash mb-2">Владелец: <span class="text-purewhite">Фокина Екатерина Валерьевна</span></p>
+                    <p class="text-xs text-ash">Локация: <span class="text-purewhite">ГАПОУ СО «ТЛК им. Н. И. Кузнецова»</span></p>
                 </div>
             </div>
 
@@ -1085,13 +1009,13 @@
         <div class="relative w-full max-w-2xl rounded-2xl bg-charcoal border border-purewhite p-6 sm:p-8 shadow-2xl max-h-[85vh] flex flex-col">
             <div class="flex items-center justify-between pb-4 mb-4 border-b border-graphite">
                 <h3 id="doc-modal-title" class="font-serif text-xl sm:text-2xl font-bold text-purewhite">Документ</h3>
-                <button type="button" onclick="closeDocModal()" class="w-9 h-9 rounded-lg bg-void border border-graphite hover:bg-purewhite hover:text-pureblack text-silver flex items-center justify-center transition-colors">✕</button>
+                <button onclick="closeDocModal()" class="w-9 h-9 rounded-lg bg-void border border-graphite hover:bg-purewhite hover:text-pureblack text-silver flex items-center justify-center transition-colors">✕</button>
             </div>
             <div id="doc-modal-body" class="text-xs sm:text-sm text-silver leading-relaxed space-y-4 overflow-y-auto pr-2">
                 <!-- Текст документа -->
             </div>
             <div class="pt-5 mt-5 border-t border-graphite flex justify-end">
-                <button type="button" onclick="closeDocModal()" class="px-6 py-3 rounded-xl bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite text-xs font-bold uppercase tracking-widest transition-all">
+                <button onclick="closeDocModal()" class="px-6 py-3 rounded-xl bg-purewhite text-pureblack hover:bg-pureblack hover:text-purewhite border border-purewhite text-xs font-bold uppercase tracking-widest transition-all">
                     Ознакомлен и согласен
                 </button>
             </div>
@@ -1109,69 +1033,149 @@
     <!-- JAVASCRIPT ЛОГИКА SPA-ПРИЛОЖЕНИЯ -->
     <script>
         // =====================================================================
+        // 1. МАРШРУТИЗАТОР (SPA HASH ROUTER) И МОБИЛЬНОЕ МЕНЮ
+        // =====================================================================
+        const validRoutes = ['home', 'tariffs', 'builder', 'catalog', 'faq', 'booking'];
+
+        function navigateTo(route) {
+            const targetRoute = validRoutes.includes(route) ? route : 'home';
+
+            // Скрываем все секции
+            document.querySelectorAll('.page-view').forEach(section => {
+                section.classList.add('hidden');
+            });
+
+            // Показываем целевую страницу
+            const activeSection = document.getElementById(`page-${targetRoute}`);
+            if (activeSection) {
+                activeSection.classList.remove('hidden');
+            }
+
+            // Обновляем активный пункт в десктопном меню
+            document.querySelectorAll('.nav-link').forEach(link => {
+                if (link.getAttribute('data-route') === targetRoute) {
+                    link.classList.add('bg-purewhite', 'text-pureblack', 'font-bold');
+                    link.classList.remove('text-ash');
+                } else {
+                    link.classList.remove('bg-purewhite', 'text-pureblack', 'font-bold');
+                    link.classList.add('text-ash');
+                }
+            });
+
+            // Обновляем активный пункт в мобильном меню
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                if (link.getAttribute('data-route') === targetRoute) {
+                    link.classList.add('bg-purewhite', 'text-pureblack');
+                    link.classList.remove('text-ash');
+                } else {
+                    link.classList.remove('bg-purewhite', 'text-pureblack');
+                    link.classList.add('text-ash');
+                }
+            });
+
+            // Закрываем мобильное меню и скроллим наверх
+            closeMobileMenu();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function handleHashChange() {
+            const hash = window.location.hash.replace('#', '');
+            navigateTo(hash || 'home');
+        }
+
+        window.addEventListener('hashchange', handleHashChange);
+
+        // Управление мобильным бургер-меню
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const burgerOpen = document.getElementById('burger-icon-open');
+        const burgerClose = document.getElementById('burger-icon-close');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                burgerOpen.classList.add('hidden');
+                burgerClose.classList.remove('hidden');
+            } else {
+                closeMobileMenu();
+            }
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            burgerOpen.classList.remove('hidden');
+            burgerClose.classList.add('hidden');
+        }
+
+        // =====================================================================
+        // 2. КОНСТРУКТОР ЦЕРЕМОНИИ (#builder)
+        // =====================================================================
+        function updateBuilder() {
+            let total = 0;
+            const items = [];
+
+            // Выбранный бокс
+            const box = document.querySelector('input[name="builder-box"]:checked');
+            if (box) {
+                const price = parseInt(box.value, 10);
+                total += price;
+                items.push({ name: box.getAttribute('data-name'), price });
+            }
+
+            // Саундтрек
+            const musicSelect = document.getElementById('builder-music');
+            const musicOpt = musicSelect.options[musicSelect.selectedIndex];
+            const musicPrice = parseInt(musicOpt.value, 10);
+            total += musicPrice;
+            items.push({ name: musicOpt.getAttribute('data-name'), price: musicPrice });
+
+            // Доп. опции
+            document.querySelectorAll('.builder-addon:checked').forEach(cb => {
+                const price = parseInt(cb.value, 10);
+                total += price;
+                items.push({ name: cb.getAttribute('data-name'), price });
+            });
+
+            // Отрисовка списка
+            const listContainer = document.getElementById('builder-summary-list');
+            listContainer.innerHTML = items.map(item => `
+                <div class="flex justify-between items-center gap-2 border-b border-graphite/70 pb-2">
+                    <span class="truncate text-silver">• ${item.name}</span>
+                    <span class="font-mono text-purewhite whitespace-nowrap">${item.price.toLocaleString('ru-RU')} ₽</span>
+                </div>
+            `).join('');
+
+            // Итоговая сумма
+            document.getElementById('builder-total-price').innerText = `${total.toLocaleString('ru-RU')} ₽`;
+
+            // Комментарий цифрового распорядителя
+            const noteEl = document.getElementById('builder-director-note');
+            if (total < 20000) {
+                noteEl.innerText = '«Спартанский выбор. Минимум углеродного следа и абсолютная тишина без переплат».';
+            } else if (total < 100000) {
+                noteEl.innerText = '«Уверенный мидл-релиз. Коллеги оценят вкус, а сисадмин успеет почистить ваш кэш».';
+            } else if (total < 300000) {
+                noteEl.innerText = '«Тяжёлый монохромный люкс. Вы уходите со сцены под овации и идеальный звук».';
+            } else {
+                noteEl.innerText = '«Уровень императора оффлайна. Обсидиан и оркестр гарантируют место в истории».';
+            }
+        }
+
+        function saveBuilderAndBook() {
+            const totalText = document.getElementById('builder-total-price').innerText;
+            const boxName = document.querySelector('input[name="builder-box"]:checked').getAttribute('data-name');
+            const label = `Кастомная сборка (${boxName}) — ${totalText}`;
+
+            setCustomBookingOption(label);
+            window.location.hash = 'booking';
+            showToast('Сборка зафиксирована и перенесена в сертификат');
+        }
+
+        // =====================================================================
         // 3. КАТАЛОГ АТРИБУТИКИ И КОРЗИНА (#catalog)
         // =====================================================================
         const catalogProducts = [
-            {
-                id: 'rel-stranger',
-                category: 'relatives',
-                categoryLabel: 'Аренда близких',
-                title: 'Загадочный незнакомец в чёрном пальто',
-                desc: 'Стоит под чёрным зонтом в 30 метрах от церемонии, молча кивает и уходит, оставляя у гостей массу вопросов.',
-                price: 15000,
-                svg: `<svg viewBox="0 0 120 120" class="w-24 h-24 stroke-purewhite fill-none" stroke-width="1.5">
-                        <path d="M25,48 Q60,18 95,48 Z" />
-                        <line x1="60" y1="48" x2="60" y2="88" />
-                        <path d="M60,88 Q60,95 53,95" />
-                        <circle cx="46" cy="64" r="6" />
-                        <path d="M36,96 L40,73 L52,73 L56,96" />
-                      </svg>`
-            },
-            {
-                id: 'rel-uncle',
-                category: 'relatives',
-                categoryLabel: 'Аренда близких',
-                title: 'Дальний дядя из-за границы',
-                desc: 'Приходит в дорогом тёмном костюме, многозначительно вздыхает, шепчет «Он знал слишком много» и уезжает на чёрном седане.',
-                price: 12000,
-                svg: `<svg viewBox="0 0 120 120" class="w-24 h-24 stroke-purewhite fill-none" stroke-width="1.5">
-                        <circle cx="60" cy="36" r="11" />
-                        <path d="M36,92 L42,54 L78,54 L84,92 Z" />
-                        <polygon points="56,54 64,54 62,74 58,74" />
-                        <rect x="76" y="72" width="18" height="14" rx="2" />
-                      </svg>`
-            },
-            {
-                id: 'rel-ex',
-                category: 'relatives',
-                categoryLabel: 'Аренда близких',
-                title: 'Безутешная экс-пассия',
-                desc: 'Появляется в тёмных очках и вуали, драматично кладёт одну белую розу на крышку и растворяется в утреннем тумане.',
-                price: 18000,
-                svg: `<svg viewBox="0 0 120 120" class="w-24 h-24 stroke-purewhite fill-none" stroke-width="1.5">
-                        <circle cx="60" cy="38" r="11" />
-                        <ellipse cx="60" cy="34" rx="22" ry="6" />
-                        <path d="M40,94 L46,56 L74,56 L80,94" />
-                        <circle cx="86" cy="54" r="5" />
-                        <line x1="86" y1="59" x2="86" y2="82" />
-                      </svg>`
-            },
-            {
-                id: 'rel-bratva',
-                category: 'relatives',
-                categoryLabel: 'Аренда близких',
-                title: 'Братва по цеху (3 чел.)',
-                desc: 'Трое крепких мужчин в чёрных пальто и тёмных очках молча стоят полукругом, создавая железобетонный авторитет.',
-                price: 25000,
-                svg: `<svg viewBox="0 0 120 120" class="w-24 h-24 stroke-purewhite fill-none" stroke-width="1.5">
-                        <circle cx="34" cy="44" r="8" />
-                        <path d="M20,90 L24,58 L44,58 L48,90" />
-                        <circle cx="60" cy="38" r="9" />
-                        <path d="M44,90 L49,52 L71,52 L76,90" />
-                        <circle cx="86" cy="44" r="8" />
-                        <path d="M72,90 L76,58 L96,58 L100,90" />
-                      </svg>`
-            },
             {
                 id: 'monolith-mini',
                 category: 'monuments',
@@ -1279,7 +1283,7 @@
                         <p class="text-xs text-ash leading-relaxed mb-6">${product.desc}</p>
                     </div>
                     <button onclick="addToCart('${product.id}')" class="w-full py-3 px-4 rounded-xl bg-void text-purewhite border border-graphite hover:bg-purewhite hover:text-pureblack hover:border-purewhite font-bold text-xs uppercase tracking-widest transition-all">
-                        + В корзину
+                        Добавить в корзину
                     </button>
                 </div>
             `).join('');
@@ -1298,11 +1302,6 @@
             renderCatalog(category);
         }
 
-        function openCatalogRelatives() {
-            navigateTo('catalog', true);
-            filterCatalog('relatives');
-        }
-
         function addToCart(productId) {
             const product = catalogProducts.find(p => p.id === productId);
             if (!product) return;
@@ -1314,7 +1313,7 @@
                 cart.push({ ...product, qty: 1 });
             }
             updateCartUI();
-            showToast(`В корзине: ${product.title}`);
+            showToast(`Добавлено: ${product.title}`);
         }
 
         function removeFromCart(productId) {
@@ -1342,7 +1341,7 @@
             const checkoutBtn = document.getElementById('checkout-cart-btn');
 
             if (cart.length === 0) {
-                container.innerHTML = `<div class="text-xs text-ash text-center py-10">Корзина пуста. Выберите атрибутику или аренду близких для вечности.</div>`;
+                container.innerHTML = `<div class="text-xs text-ash text-center py-10">Корзина пуста. Выберите что-нибудь для вечности.</div>`;
                 checkoutBtn.disabled = true;
             } else {
                 checkoutBtn.disabled = false;
@@ -1352,7 +1351,7 @@
                             <div class="text-xs font-bold text-purewhite truncate">${item.title}</div>
                             <div class="text-[11px] font-mono text-ash mt-0.5">${item.qty} шт. × ${item.price.toLocaleString('ru-RU')} ₽</div>
                         </div>
-                        <button type="button" onclick="removeFromCart('${item.id}')" class="w-7 h-7 rounded-lg bg-void border border-graphite hover:bg-purewhite hover:text-pureblack text-xs text-silver flex items-center justify-center shrink-0" title="Удалить">✕</button>
+                        <button onclick="removeFromCart('${item.id}')" class="w-7 h-7 rounded-lg bg-void border border-graphite hover:bg-purewhite hover:text-pureblack text-xs text-silver flex items-center justify-center shrink-0" title="Удалить">✕</button>
                     </div>
                 `).join('');
             }
@@ -1370,7 +1369,7 @@
             document.getElementById('cert-holder-cart-line').classList.remove('hidden');
             document.getElementById('cert-holder-cart').innerText = fullCartText;
 
-            navigateTo('booking', true);
+            window.location.hash = 'booking';
             showToast('Заказ из корзины прикреплён к сертификату');
         }
 
@@ -1458,7 +1457,7 @@
         function selectTariffAndBook(tariffName, price) {
             const label = `Тариф «${tariffName}» — ${price.toLocaleString('ru-RU')} ₽`;
             setCustomBookingOption(label);
-            navigateTo('booking', true);
+            window.location.hash = 'booking';
             showToast(`Выбран тариф: ${tariffName}`);
         }
 
@@ -1515,20 +1514,13 @@
             }, 3000);
         }
 
-        function initApp() {
+        window.addEventListener('DOMContentLoaded', () => {
             renderCatalog('all');
             updateBuilder();
             updateCartUI();
             liveUpdateCertificate();
-            const initialHash = window.location.hash.replace('#', '');
-            navigateTo(validRoutes.includes(initialHash) ? initialHash : 'home', false);
-        }
-
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initApp);
-        } else {
-            initApp();
-        }
+            handleHashChange();
+        });
     </script>
 </body>
 </html>
